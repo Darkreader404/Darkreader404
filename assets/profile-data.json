@@ -2,16 +2,12 @@
   "user": "Darkreader404",
   "source": "Public GitHub calendar",
   "source_url": "https://github.com/Darkreader404?tab=overview",
-  "fetched_at": "2026-12-23T08:52:53Z",
-  "start_date": "2025-12-24",
-  "end_date": "2026-12-23",
+  "fetched_at": "2026-12-24T08:58:31Z",
+  "start_date": "2025-12-25",
+  "end_date": "2026-12-24",
   "total_contributions": 52,
   "restricted_contributions": null,
   "days": [
-    {
-      "date": "2025-12-24",
-      "contributionCount": 0
-    },
     {
       "date": "2025-12-25",
       "contributionCount": 0
@@ -1466,6 +1462,10 @@
     },
     {
       "date": "2026-12-23",
+      "contributionCount": 0
+    },
+    {
+      "date": "2026-12-24",
       "contributionCount": 0
     }
   ]
